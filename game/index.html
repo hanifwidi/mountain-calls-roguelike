@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — Nine Gates of the Howling Pass</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="banner">        /\
+       /  \      WHEN THE MOUNTAIN CALLS
+      / /\ \     Nine Gates of the Howling Pass — an ASCII roguelike
+     / /  \ \    Nine regions. One quest. Gear gates the danger.
+    /_/    \_\   The way back is not the way you came.</div>
+</header>
+<main>
+  <pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+  <section id="panel" aria-label="Quest, gear and enemy intents"></section>
+</main>
+<footer>
+  <div id="legend"></div>
+  <div>Move: arrows / WASD / HJKL (bump a foe to strike) · . wait · Space brace · F throw stone · B ring bell · R new seed</div>
+  <form id="seedForm"><label>Seed <input id="seedInput" value="HOWL-9" size="10"></label> <button type="submit">Build this pass</button></form>
+  <div class="credit">Art credit: every glyph, banner and map above is original ASCII art drawn in this game's own code. No asset packs, no borrowed art — the mountain is made of letters.</div>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

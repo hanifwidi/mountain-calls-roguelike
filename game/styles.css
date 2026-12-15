@@ -1,0 +1,30 @@
+body { background: #10131c; color: #e8e4d8; font-family: ui-monospace, Menlo, Consolas, monospace; margin: 0; padding: 14px 18px; }
+.banner { white-space: pre; color: #ffd98a; font-size: 17px; line-height: 1.25; font-weight: 700; }
+main { display: flex; gap: 18px; align-items: flex-start; margin-top: 10px; }
+#map { font-size: 19px; line-height: 1.12; letter-spacing: 2px; background: #171b28; padding: 12px 14px; border: 2px solid #3a4260; margin: 0; }
+#panel { width: 430px; font-size: 16px; line-height: 1.45; background: #171b28; border: 2px solid #3a4260; padding: 14px 16px; }
+.quest { color: #ffd98a; font-weight: 700; font-size: 18px; margin: 8px 0 2px; }
+.clue { color: #9fd8ff; margin-bottom: 8px; }
+.gear .have { color: #8be28b; font-weight: 700; }
+.gear .lack { color: #8a90a5; }
+.intent { margin: 10px 0; color: #ffb3a0; }
+.choice { color: #c9f2c9; margin: 10px 0; }
+.log { color: #cfd4e6; border-top: 1px solid #3a4260; padding-top: 8px; }
+.end { margin-top: 12px; background: #24331f; border: 2px solid #8be28b; padding: 10px; color: #eaffea; font-weight: 700; }
+footer { margin-top: 12px; font-size: 14px; color: #aeb6cc; line-height: 1.6; }
+.credit { color: #ffd98a; }
+.hero { color: #ffffff; background: #b8860b; font-weight: 900; }
+.foe { color: #ff7a66; font-weight: 900; }
+.boss { color: #ff3860; font-weight: 900; }
+.gear { color: #ffe066; font-weight: 900; }
+.goal { color: #ffe066; font-weight: 900; }
+.exit { color: #8be28b; font-weight: 900; }
+.rock { color: #7d86a3; }
+.pine { color: #3f9e5f; }
+.road { color: #565e78; }
+.ice { color: #bfe9ff; }
+.dark { color: #6b5ca5; }
+.chasm { color: #ff9f43; font-weight: 700; }
+.wind { color: #7ee0d2; }
+.rubble { color: #ff3860; font-weight: 900; }
+input, button { font: inherit; background: #232842; color: #e8e4d8; border: 1px solid #3a4260; padding: 2px 8px; }
