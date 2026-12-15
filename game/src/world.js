@@ -29,7 +29,7 @@ export const QUESTS = [
 ];
 
 export const GEAR = {
-  crampons: { glyph: 'c', name: 'Crampons', use: 'ice % cannot hurt you' },
+  crampons: { glyph: 's', name: 'Spiked Crampons', use: 'ice % cannot hurt you' },
   lantern: { glyph: 'L', name: 'Storm Lantern', use: 'dark : cannot drain you' },
   rope: { glyph: 'r', name: 'Climbing Rope', use: 'cross chasms =' },
   bell: { glyph: 'b', name: 'Iron Bell', use: 'ring [B]: stun beasts' },

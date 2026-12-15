@@ -34,7 +34,7 @@ export function passable(s, x, y) {
 
 function tileEffect(s) {
   const t = tileAt(s.world, s.x, s.y);
-  if (t === '%' && !s.gear.has('crampons')) hurt(s, 1, 'Ice bites through bare boots — find Crampons (c)');
+  if (t === '%' && !s.gear.has('crampons')) hurt(s, 1, 'Ice bites through bare boots — find Spiked Crampons (s)');
   if (t === ':' && !s.gear.has('lantern')) hurt(s, 1, 'Darkness drains you — find the Storm Lantern (L)');
   if (t === 'g' && !s.gear.has('cloak')) {
     const nx = s.x + (s.world.rng.chance(0.5) ? 1 : -1);

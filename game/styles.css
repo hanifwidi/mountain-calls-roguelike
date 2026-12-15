@@ -1,8 +1,8 @@
-body { background: #10131c; color: #e8e4d8; font-family: ui-monospace, Menlo, Consolas, monospace; margin: 0; padding: 14px 18px; }
-.banner { white-space: pre; color: #ffd98a; font-size: 17px; line-height: 1.25; font-weight: 700; }
-main { display: flex; gap: 18px; align-items: flex-start; margin-top: 10px; }
-#map { font-size: 19px; line-height: 1.12; letter-spacing: 2px; background: #171b28; padding: 12px 14px; border: 2px solid #3a4260; margin: 0; }
-#panel { width: 430px; font-size: 16px; line-height: 1.45; background: #171b28; border: 2px solid #3a4260; padding: 14px 16px; }
+body { background: #10131c; color: #e8e4d8; font-family: ui-monospace, Menlo, Consolas, monospace; margin: 0; padding: 10px 14px; }
+.banner { white-space: pre; color: #ffd98a; font-size: 15px; line-height: 1.2; font-weight: 700; }
+main { display: flex; gap: 14px; align-items: flex-start; margin-top: 8px; }
+#map { font-size: 16px; line-height: 1.1; letter-spacing: 2px; background: #171b28; padding: 10px 12px; border: 2px solid #3a4260; margin: 0; }
+#panel { width: 400px; font-size: 14.5px; line-height: 1.38; background: #171b28; border: 2px solid #3a4260; padding: 12px 14px; }
 .quest { color: #ffd98a; font-weight: 700; font-size: 18px; margin: 8px 0 2px; }
 .clue { color: #9fd8ff; margin-bottom: 8px; }
 .gear .have { color: #8be28b; font-weight: 700; }
